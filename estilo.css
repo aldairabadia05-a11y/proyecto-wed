@@ -1,0 +1,147 @@
+*::after,
+*::before,
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0 auto;
+    max-width: 1200px;
+    font-family: 'Lato', sans-serif;
+    color: #000;
+    padding: 0 20px; /* Un pequeño margen a los lados para pantallas medianas */
+}
+
+img {
+    max-width: 100%;
+}
+
+/* === ESTILOS DE LA BARRA DE NAVEGACIÓN (HEADER) === */
+
+header {
+    padding: 30px 0 40px 0;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+
+.navbar-logo h1 {
+    font-size: 28px;
+    font-weight: 900;
+    letter-spacing: 1px;
+}
+
+/* Estilos de la barra de búsqueda */
+.navbar-search {
+    display: flex;
+    align-items: center;
+    flex-grow: 0.5; /* Hace que el buscador tome un tamaño equilibrado al centro */
+    margin: 0 20px;
+}
+
+.navbar-search input {
+    width: 100%;
+    padding: 10px 15px;
+    border: 2px solid #000;
+    border-radius: 5px 0 0 5px;
+    outline: none;
+    font-family: 'Lato', sans-serif;
+}
+
+.navbar-search button {
+    padding: 10px 20px;
+    background-color: #000;
+    color: #fff;
+    border: 2px solid #000;
+    border-radius: 0 5px 5px 0;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background .3s;
+}
+
+.navbar-search button:hover {
+    background-color: #333;
+    border-color: #333;
+}
+
+/* Icono del Carrito */
+.container-icon {
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+}
+
+.icon-cart {
+    width: 40px;
+    height: 40px;
+}
+
+/* === ESTILOS DE LA TIENDA (PRODUCTOS) === */
+
+.container-items {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.item {
+    border-radius: 10px;
+    overflow: hidden; /* Evita que la imagen se salga del borde al hacer zoom */
+    border: 1px solid #eaeaea; /* Un borde sutil para definir el producto */
+    transition: box-shadow .3s;
+}
+
+.item:hover {
+    box-shadow: 0 10px 20px rgba(0, 0, 20, 0.15);
+}
+
+/* Corregido: Agregado el punto (.) a .item img */
+.item img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 10px 10px 0 0;
+    transition: all .5s;
+}
+
+.item figure {
+    overflow: hidden;
+}
+
+.item:hover img {
+    transform: scale(1.1); /* Bajé un poco el zoom a 1.1 para que se vea más elegante */
+}
+
+.info-product {
+    padding: 15px 20px;
+    line-height: 1.6;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.price {
+    font-size: 18px;
+    font-weight: 900;
+}
+
+.info-product button {
+    border: none;
+    background-color: #000;
+    color: #fff;
+    padding: 12px 10px;
+    cursor: pointer;
+    font-weight: bold;
+    border-radius: 5px;
+    transition: background .3s;
+}
+
+.info-product button:hover {
+    background-color: #333;
+}
